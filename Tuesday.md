@@ -1,12 +1,14 @@
-# Tuesday
+# Tuesday 22nd June 
+
+See below for Tuesday session details and connection information.
 
 ## Session 4: Pulsar Timing	
 
-Start time: 
+Start time: 07:00 UTC
 
-Connection details: 
+Connection details:  **coming soon**
 
-Chair: 
+Chair: **tbd**
 
 | Time (UTC) | Speaker(s) | Title | 
 | ---------- | ---------- | ----- | 
@@ -22,9 +24,9 @@ Chair:
 
 ## Session 5: Pulsar Timing
 
-Start time: 
+Start time: 15:00 UTC
 
-Connection details: **to do**
+Connection details: **coming soon**
 
 Chair: Ingrid Stairs
 
@@ -40,11 +42,11 @@ Chair: Ingrid Stairs
 		
 ## Session 6: Pulsar Timing
 
-Start time:
+Start time: 23:00 UTC
 
-Connection details:
+Connection details: **coming soon**
 
-Chair:
+Chair: **tbd**
 
 | Time (UTC) | Speaker(s) | Title | 
 | ---------- | ---------- | ----- | 
