@@ -1,8 +1,6 @@
-IPTA home page 
+# IPTA 2021 Science Week: schedule at a glance
 
-Click on the day for more detalsed daily schedules
-
-Table here 
+Click on the full schedule links for full program details and connection details. 
 
 
 | Day                 | Topics  | Full schedule link | 
