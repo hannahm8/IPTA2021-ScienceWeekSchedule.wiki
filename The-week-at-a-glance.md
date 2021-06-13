@@ -7,8 +7,8 @@ Table here
 
 | Day                 | Topics  | Full schedule link | 
 | ------------------- | ------- | ------------------ | 
-| Monday 21st June    | Session 1: Overview and PTA Updates <br> Session 2:  Overview and PTA Updates <br>Session 3: Pulsar searching | [Monday schedule](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Monday) |
-| Tuesday 22nd June   | Session 1: Pulsar timing <br> Session 2: Pulsar timing <br> Session 3: Pulsar timing | [Tuesday schedule](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Tuesday) |
-| Wednesday 23rd June | 
+| Monday 21st June    | Session 1: Overview and PTA Updates <br> Session 2:  Overview and PTA Updates <br>Session 3: Pulsar searching | [Monday full schedule](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Monday) |
+| Tuesday 22nd June   | Session 4: Pulsar timing <br> Session 5: Pulsar timing <br> Session 6: Pulsar timing | [Tuesday full schedule](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Tuesday) |
+| Wednesday 23rd June | Session 7: EPO/Noise budget <br> Session 8: Noise budget <br> Session 9 GW detection | [Wednesday full schedule](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Wednesday)
 | Thursday 24th June  | 
 | Friday 25th June    | 
