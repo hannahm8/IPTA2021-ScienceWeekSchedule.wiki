@@ -1,12 +1,14 @@
-# Friday
+# Friday 25th June
+
+See below for Friday session details and connection information.
 
 ## Session 13: New PTAs/GW Sources
 
-Start time: 
+Start time: 07:00 UTC
 
-Connection details:
+Connection details: **coming soon**
 
-Chair: 
+Chair: **tbd**
 
 
 | Time (UTC) | Speaker(s) | Title |
@@ -19,11 +21,11 @@ Chair:
 | 9:00 | Discussion               |  |
 	
 	
-## Session 14:GW Sources	
+## Session 14: GW Sources	
 
-Start time: 
+Start time: 15:00 UTC
 
-Connection details:
+Connection details: **coming soon**
 
 Chair: Katerina Chatziioannou
 
