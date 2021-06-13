@@ -1,10 +1,14 @@
+# Wednesday 23rd June
+
+See below for Wednesday session details and connection information.
+
 ## Session 7: EPO/Noise Budget
 
-Start time:
+Start time: 07:00 UTC
 
-Connection details:
+Connection details: **coming soon**
 
-Chair:
+Chair: **tbd**
 
 | Time (UTC) | Speaker(s) | Title | 
 | ---------- | ---------- | ----- | 
@@ -17,9 +21,9 @@ Chair:
 		
 ## Session 8: Noise Budget
 
-Start time: 
+Start time: 15:00 UTC
 
-Connection details: 
+Connection details: **coming soon**
 
 Chair: Dan Stinebring
 
@@ -37,12 +41,11 @@ Chair: Dan Stinebring
 		
 ## Session 9: GW Detection
 
-Start time: 
+Start time: 23:00 UTC
 
-Connection details: 
+Connection details: **coming soon**
 
-Chair: 
-
+Chair: **tbd**
 
 | Time (UTC) | Speaker(s) | Title | 
 | ---------- | ---------- | ----- | 
