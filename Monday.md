@@ -1,14 +1,15 @@
-# Monday .....
+# Monday 21st June
+
+See below for Monday session details and connection information. 
 
 
+## Session 1: Overview and PTA Updates
 
-## Session 1 Overview and PTA Updates
+Start time: 07:00 UTC
 
-Start time: 
+Connection details: **coming soon**
 
-Connection details:
-
-Chair:
+Chair: **tbd**
 
 | Time (UTC) | Speaker(s) | Title |
 | ---------- | ---------- | ----- |
@@ -19,7 +20,11 @@ Chair:
 | 8:40 | George Hobbs                        | PPTA Update |
 | 9:10 | Discussion	
 		
-## Session 2	Overview and PTA Updates	
+## Session 2: Overview and PTA Updates	
+
+Start time: 15:00 UTC
+
+Connection details: **coming soon**
 
 Chair: David Nice
 
@@ -33,13 +38,13 @@ Chair: David Nice
 | 17:00 | Discussion	                   |                |
 		
 
-## Session 3	Pulsar Searching	
+## Session 3: Pulsar Searching	
 
-Start time: 
+Start time: 23:00 UTC
 
-Connection details: **to do**
+Connection details:  **coming soon**
 
-Chair: **to do**
+Chair: **tbd**
 
 | Time (UTC) | Speaker(s) | Title |
 | ---------- | ---------- | ----- |
