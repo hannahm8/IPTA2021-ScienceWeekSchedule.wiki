@@ -1,3 +1,5 @@
+![](http://ipta4gw.org/assets/img/ipta-logo-med.png) 
+
 # IPTA 2021 Science Week at a glance
 
 Click on the full schedule links for full program details and connection details. 
