@@ -1,4 +1,6 @@
-# IPTA 2021 Science Week Schedule
+![](http://ipta4gw.org/assets/img/ipta-logo-med.png) 
+
+# IPTA 2021 Science Week
 
 Welcome to the IPTA@Zoom 2021 meeting! These wiki pages contain the science week schedule and connection details. 
 
