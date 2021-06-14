@@ -1,6 +1,6 @@
 # Thursday 24th June
 
-See below for Thursday session details and connection information.
+See below for Thursday session details and connection information. See the [abstracts](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Abstracts) page for talk details. 
 
 ## Session 10: Facilities/GW Detection
 
