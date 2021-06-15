@@ -8,7 +8,7 @@ Start time: 07:00 UTC
 
 Connection details:  **coming soon**
 
-Chair: **tbd**
+Chair: Willem van Straten
 
 | Time (UTC) | Speaker(s) | Title | 
 | ---------- | ---------- | ----- | 
@@ -46,7 +46,7 @@ Start time: 23:00 UTC
 
 Connection details: **coming soon**
 
-Chair: **tbd**
+Chair: Matthew Bailes
 
 | Time (UTC) | Speaker(s) | Title | 
 | ---------- | ---------- | ----- | 
