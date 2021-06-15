@@ -37,6 +37,7 @@ Chair: Dan Stinebring
 | 16:00 | Krishnakumar Moochickal Ambalappat | InPTA three year dataset: Understanding the ISM and Solar wind |
 | 16:15 | Aurélien Chalumeau                 | Single-pulsar noise model selection on the EPTA DR2 6-pulsar dataset |
 | 16:30 | Jeffrey Hazboun                    | NANOGrav 12.5-year Noise Modeling |
+|16:45|Konstantinos Gourgouliatos|Contribution of the mangetospheric moment of inertia to pulsar timing noise|
 | 16:45 | Discussion | |
 		
 ## Session 9: GW Detection
@@ -50,7 +51,7 @@ Chair: Sarah Burke Spolaor
 | Time (UTC) | Speaker(s) | Title | 
 | ---------- | ---------- | ----- | 
 | 23:00 | 3P+ Discussion | |
-| 00:00 | Sarah Vigeland | Detecton Overview |
+| 00:00 | Sarah Vigeland | Detection Overview |
 | 00:30 | Levi Schult    | Factorized Likelihood and Dropout Analyses of IPTADR2 |
 | 00:45 | Aaron Johnson  | Examining Bias in Gravitational Wave Statistics for Pulsar Timing Arrays |
 | 01:00 | Discussion     | |
