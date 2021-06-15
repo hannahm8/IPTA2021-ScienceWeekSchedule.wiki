@@ -8,7 +8,7 @@ Start time: 07:00 UTC
 
 Connection details: **coming soon**
 
-Chair: **tbd**
+Chair: Alberto Sesana
 
 
 | Time (UTC) | Speaker(s) | Title |
