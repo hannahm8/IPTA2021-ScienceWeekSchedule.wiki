@@ -8,7 +8,7 @@ Start time: 07:00 UTC
 
 Connection details: **coming soon**
 
-Chair: **tbd**
+Chair: Renee Spiewak
 
 | Time (UTC) | Speaker(s) | Title | 
 | ---------- | ---------- | ----- | 
@@ -45,7 +45,7 @@ Start time: 23:00 UTC
 
 Connection details: **coming soon**
 
-Chair: **tbd**
+Chair: Sarah Burke Spolaor
 
 | Time (UTC) | Speaker(s) | Title | 
 | ---------- | ---------- | ----- | 
