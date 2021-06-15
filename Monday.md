@@ -10,7 +10,7 @@ Start time: 07:00 UTC
 
 Connection details: **coming soon**
 
-Chair: **tbd**
+Chair: Michael Kramer
 
 | Time (UTC) | Speaker(s) | Title |
 | ---------- | ---------- | ----- |
@@ -45,7 +45,7 @@ Start time: 23:00 UTC
 
 Connection details:  **coming soon**
 
-Chair: **tbd**
+Chair: **tdb**
 
 | Time (UTC) | Speaker(s) | Title |
 | ---------- | ---------- | ----- |
