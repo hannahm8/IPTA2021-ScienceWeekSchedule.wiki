@@ -17,9 +17,8 @@ Chair: Willem van Straten
 | 7:45 | Jingbo Wang    | Study of jitter and emission variation with FAST |
 | 8:00 | Axl Rogers     | Demonstrating the Impact of Instrumental Calibration on high-precision Pulsar Timing |
 | 8:15 | Marcus Lower   | A MeerKAT’s perspective of the Double Pulsar eclipses |
-| 8:30 | Patrick Meyers | Using pulsar timing data to perform parameter estimation of  a two-component neutron star model with spin wandering |
-| 8:45 | Parul Janagal  | Wide-band Studies on the Subpulse Drifting Phenomenon in PSR J1822-2256 |
-| 9:00 | Discussion	| |
+| 8:30 | Patrick Meyers | Using pulsar timing data to perform parameter estimation of  a two-component neutron star model with spin wandering 
+| 8:45 | Discussion	| |
 
 
 ## Session 5: Pulsar Timing
