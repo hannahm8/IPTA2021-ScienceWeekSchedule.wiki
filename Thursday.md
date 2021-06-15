@@ -25,7 +25,7 @@ Start time: 15:00 UTC
 
 Connection details: **coming soon**
 
-Chair: **tbd**
+Chair: Delphine Perrodin
 
 | Time (UTC) | Speaker(s) | Title |
 | ---------- | ---------- | ----- |
