@@ -45,7 +45,7 @@ Start time: 23:00 UTC
 
 Connection details:  **coming soon**
 
-Chair: **tdb**
+Chair: Megan DeCesar
 
 | Time (UTC) | Speaker(s) | Title |
 | ---------- | ---------- | ----- |
