@@ -8,7 +8,7 @@ See the [abstracts](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wik
 
 Start time: 07:00 UTC
 
-Connection details: **coming soon**
+Connection details: use the 0700UTC-Zoom invite sent by email
 
 Chair: Michael Kramer
 
@@ -25,7 +25,7 @@ Chair: Michael Kramer
 
 Start time: 15:00 UTC
 
-Connection details: **coming soon**
+Connection details: use the 1500UTC-Zoom invite sent by email
 
 Chair: David Nice
 
@@ -43,7 +43,7 @@ Chair: David Nice
 
 Start time: 23:00 UTC
 
-Connection details:  **coming soon**
+Connection details:  use the 2300UTC-Zoom invite sent by email
 
 Chair: Megan DeCesar
 
