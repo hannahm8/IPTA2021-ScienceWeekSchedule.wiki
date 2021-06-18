@@ -18,3 +18,5 @@ Daily detailed schedules:
  - [Friday 25th June 2021](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Friday)
 
 Abstracts can be viewed [here](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Abstracts).
+
+Click here for a [fun activity](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Origami.pdf).
