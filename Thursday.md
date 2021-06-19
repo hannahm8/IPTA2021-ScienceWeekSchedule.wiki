@@ -6,7 +6,7 @@ See below for Thursday session details and connection information. See the [abst
 
 Start time: 07:00 UTC
 
-Connection details: **coming soon**
+Connection details: [https://nanograv.zoom.us/j/99856675077](https://nanograv.zoom.us/j/99856675077)
 
 Chair: Ramesh Bhat
 
@@ -23,7 +23,7 @@ Chair: Ramesh Bhat
 
 Start time: 15:00 UTC
 
-Connection details: **coming soon**
+Connection details: [https://nanograv.zoom.us/j/99179873757](https://nanograv.zoom.us/j/99179873757)
 
 Chair: Delphine Perrodin
 
@@ -41,7 +41,7 @@ Chair: Delphine Perrodin
 
 Start time: 23:00 UTC
 
-Connection details: **coming soon**
+Connection details: [https://nanograv.zoom.us/j/96531929821](https://nanograv.zoom.us/j/96531929821)
 
 Chair: Shi Dai
 
