@@ -6,7 +6,7 @@ See below for Friday session details and connection information. See the [abstra
 
 Start time: 07:00 UTC
 
-Connection details: **coming soon**
+Connection details: [https://nanograv.zoom.us/j/99101224885](https://nanograv.zoom.us/j/99101224885)
 
 Chair: Alberto Sesana
 
@@ -25,7 +25,7 @@ Chair: Alberto Sesana
 
 Start time: 15:00 UTC
 
-Connection details: **coming soon**
+Connection details: [https://nanograv.zoom.us/j/93009027417](https://nanograv.zoom.us/j/93009027417)
 
 Chair: Katerina Chatziioannou
 
