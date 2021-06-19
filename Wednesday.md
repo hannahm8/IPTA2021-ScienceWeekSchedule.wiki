@@ -6,7 +6,7 @@ See below for Wednesday session details and connection information. See the [abs
 
 Start time: 07:00 UTC
 
-Connection details: **coming soon**
+Connection details: [ https://nanograv.zoom.us/j/94109679295]( https://nanograv.zoom.us/j/94109679295)
 
 Chair: Renee Spiewak
 
@@ -23,7 +23,7 @@ Chair: Renee Spiewak
 
 Start time: 15:00 UTC
 
-Connection details: **coming soon**
+Connection details: [https://nanograv.zoom.us/j/95481900553](https://nanograv.zoom.us/j/95481900553)
 
 Chair: Dan Stinebring
 
@@ -44,7 +44,7 @@ Chair: Dan Stinebring
 
 Start time: 23:00 UTC
 
-Connection details: **coming soon**
+Connection details: [https://nanograv.zoom.us/j/92853267933](https://nanograv.zoom.us/j/92853267933)
 
 Chair: Sarah Burke Spolaor
 
