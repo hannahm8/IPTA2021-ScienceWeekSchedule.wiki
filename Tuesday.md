@@ -6,7 +6,7 @@ See below for Tuesday session details and connection information. See the [abstr
 
 Start time: 07:00 UTC
 
-Connection details:  **coming soon**
+Connection details:  [https://nanograv.zoom.us/j/93396756724](https://nanograv.zoom.us/j/93396756724)
 
 Chair: Willem van Straten
 
@@ -25,7 +25,7 @@ Chair: Willem van Straten
 
 Start time: 15:00 UTC
 
-Connection details: **coming soon**
+Connection details: [https://nanograv.zoom.us/j/93293885526](https://nanograv.zoom.us/j/93293885526)
 
 Chair: Ingrid Stairs
 
@@ -43,7 +43,7 @@ Chair: Ingrid Stairs
 
 Start time: 23:00 UTC
 
-Connection details: **coming soon**
+Connection details: [https://nanograv.zoom.us/j/93293885526](https://nanograv.zoom.us/j/93293885526)
 
 Chair: Matthew Bailes
 
