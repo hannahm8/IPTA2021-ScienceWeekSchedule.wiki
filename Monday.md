@@ -8,7 +8,7 @@ See the [abstracts](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wik
 
 Start time: 07:00 UTC
 
-Connection details: use the 0700UTC-Zoom invite sent by email
+Connection details: [https://nanograv.zoom.us/j/96429191501](https://nanograv.zoom.us/j/96429191501)
 
 Chair: Michael Kramer
 
@@ -25,7 +25,7 @@ Chair: Michael Kramer
 
 Start time: 15:00 UTC
 
-Connection details: use the 1500UTC-Zoom invite sent by email
+Connection details: [https://nanograv.zoom.us/j/96612680543](https://nanograv.zoom.us/j/96612680543)
 
 Chair: David Nice
 
@@ -43,7 +43,7 @@ Chair: David Nice
 
 Start time: 23:00 UTC
 
-Connection details:  use the 2300UTC-Zoom invite sent by email
+Connection details:  [https://nanograv.zoom.us/j/93260684627](https://nanograv.zoom.us/j/93260684627)
 
 Chair: Megan DeCesar
 
