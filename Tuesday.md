@@ -6,7 +6,8 @@ See below for Tuesday session details and connection information. See the [abstr
 
 Start time: 07:00 UTC
 
-Connection details:  [https://nanograv.zoom.us/j/93396756724](https://nanograv.zoom.us/j/93396756724)
+Zoom:  [https://nanograv.zoom.us/j/93396756724](https://nanograv.zoom.us/j/93396756724)
+Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: Willem van Straten
 
@@ -25,7 +26,8 @@ Chair: Willem van Straten
 
 Start time: 15:00 UTC
 
-Connection details: [https://nanograv.zoom.us/j/93293885526](https://nanograv.zoom.us/j/93293885526)
+Zoom: [https://nanograv.zoom.us/j/93293885526](https://nanograv.zoom.us/j/93293885526)
+Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: Ingrid Stairs
 
@@ -43,7 +45,8 @@ Chair: Ingrid Stairs
 
 Start time: 23:00 UTC
 
-Connection details: [https://nanograv.zoom.us/j/93293885526](https://nanograv.zoom.us/j/93293885526)
+Zoom: [https://nanograv.zoom.us/j/93293885526](https://nanograv.zoom.us/j/93293885526)
+Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: Matthew Bailes
 
