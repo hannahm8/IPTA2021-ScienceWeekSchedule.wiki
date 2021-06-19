@@ -19,3 +19,7 @@ If you would like to add the meeting schedule to your calendar, you can use one 
 
 - Google calendar: [https://calendar.google.com/calendar/u/0?cid=bzB1aTcydWp0Mmg3cHQycjY2dnUxcDIwaDhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ](https://calendar.google.com/calendar/u/0?cid=bzB1aTcydWp0Mmg3cHQycjY2dnUxcDIwaDhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 - iCal: [https://calendar.google.com/calendar/ical/o0ui72ujt2h7pt2r66vu1p20h8%40group.calendar.google.com/public/basic.ics](https://calendar.google.com/calendar/ical/o0ui72ujt2h7pt2r66vu1p20h8%40group.calendar.google.com/public/basic.ics)
+
+## For fun
+
+Click here for a [fun activity](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Origami.pdf).
