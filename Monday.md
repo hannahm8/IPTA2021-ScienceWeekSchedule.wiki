@@ -10,7 +10,7 @@ Start time: 07:00 UTC
 
 Zoom: [https://nanograv.zoom.us/j/96429191501](https://nanograv.zoom.us/j/96429191501)
 
-Youtube: [https://www.youtube.com/watch?v=jnqM1UI7pbw](https://www.youtube.com/watch?v=jnqM1UI7pbw)
+Youtube: 
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
