@@ -4,7 +4,7 @@
 
 Try your hand at some origami radio telescope building [here](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Origami.pdf)!
 
-Share a photo of your results here or email to hannahmiddleton@swin.edu.au
+Share a photo of your results in this [google drive](https://drive.google.com/drive/folders/1ld10sUJ-rfxDCQu0qmsfndbrSDVDRrM2?usp=sharing) or email to hannahmiddleton@swin.edu.au.
 
 
 ## 3 Minute Talks
