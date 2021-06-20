@@ -19,7 +19,7 @@ Chair: Alberto Sesana
 | 8:00 | David Izquierdo-Villalba | The massive binary black hole population across cosmic time seen under a semi-analytical perspective |
 | 8:15 | Hannah Middleton     | Massive black hole binaries and pulsar timing array results |
 | 8:30 | Stas Shabala             | Powerful radio jets as probes of binary supermassive black holes |
-| 9:00 | Discussion               |  |
+| 9:00 | Gather.Town Discussion	               |  |
 	
 	
 ## Session 14: GW Sources	
