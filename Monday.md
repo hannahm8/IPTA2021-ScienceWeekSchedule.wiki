@@ -20,7 +20,7 @@ Chair: Michael Kramer
 | 7:40 | Lucas Guillemot                     | EPTA Update |
 | 8:10 | Bhal Chandra Joshi                  | InPTA Update |
 | 8:40 | George Hobbs                        | PPTA Update |
-| 9:10 | Discussion	
+| 9:10 | Gather.Town Discussion	
 		
 ## Session 2: Overview and PTA Updates	
 
@@ -38,7 +38,7 @@ Chair: David Nice
 | 16:00 | Jingbo Wang                      | CPTA Update |
 | 16:30 | Siyuan Chen                      | IPTA second data release - Search for an isotropic Gravitational Wave Background |
 | 16:45 | Siyuan Chen                      | DR2 Discussion |
-| 17:00 | Discussion	                   |                |
+| 17:00 | Gather.Town Discussion		                   |                |
 		
 
 ## Session 3: Pulsar Searching	
@@ -58,4 +58,4 @@ Chair: Megan DeCesar
 | 23:45 | Kshitij Aggarwal            | Population synthesis study of millisecond pulsar spectral indexes |
 | 00:00 | Shashank Bhat               | Mask R-CNN based Accelerated Binary Pulsar Signature Detection for Square Kilometre Array |
 | 00:15 | Rahul Sengar                | GPU accelerated reprocessing of the HTRU-S LowLat and PMPS Survey: Discovery of 83 pulsars. |
-| 00:30 | Discussion |  | 
+| 00:30 | Gather.Town Discussion	 |  | 
