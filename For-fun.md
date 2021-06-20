@@ -1,4 +1,4 @@
-# 
+# For fun!
 
 ## Origami
 
