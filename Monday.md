@@ -15,7 +15,7 @@ Chair: Michael Kramer
 
 | Time (UTC) | Speaker(s) | Title |
 | ---------- | ---------- | ----- |
-| 7:00 | Maura McLaughlin and Daniel Reardon | Welcome and overview |
+| 7:00 | Maura McLaughlin and Hannah Middleton | Welcome and overview |
 | 7:10 | Dick Manchester                     | The IPTA – Origins, Development and Future |
 | 7:40 | Lucas Guillemot                     | EPTA Update |
 | 8:10 | Bhal Chandra Joshi                  | InPTA Update |
@@ -33,12 +33,13 @@ Chair: David Nice
 
 | Time (UTC) | Speaker(s) | Title |
 | ---------- | ---------- | ----- |
-| 15:00 | Thankful Cromartie and Nihan Pol | NANOGrav Update |
-| 15:30 | Ryan Shannon                     | MeerTIME Update |
-| 16:00 | Jingbo Wang                      | CPTA Update |
-| 16:30 | Siyuan Chen                      | IPTA second data release - Search for an isotropic Gravitational Wave Background |
-| 16:45 | Siyuan Chen                      | DR2 Discussion |
-| 17:00 | Gather.Town Discussion		                   |                |
+| 15:00 | Maura McLaughlin and Hannah Middleton | Welcome and overview |
+| 15:10 | Thankful Cromartie and Nihan Pol | NANOGrav Update |
+| 15:40 | Ryan Shannon                     | MeerTIME Update |
+| 16:10 | Jingbo Wang                      | CPTA Update |
+| 16:40 | Siyuan Chen                      | IPTA second data release - Search for an isotropic Gravitational Wave Background |
+| 16:55 | Siyuan Chen                      | DR2 Discussion |
+| 17:10 | Gather.Town Discussion		                   |                |
 		
 
 ## Session 3: Pulsar Searching	
@@ -52,10 +53,11 @@ Chair: Megan DeCesar
 
 | Time (UTC) | Speaker(s) | Title |
 | ---------- | ---------- | ----- |
-| 23:00 | Prajwal Voraganti Padmanabh | The MPIfR Galactic Plane survey: System setup and early discoveries |
-| 23:15 | Bhaswati Bhattacharyya      | Pulsar searches with the GMRT |
-| 23:30 | Zhichen Pan                 | FAST Globular Cluster Pulsar Survey |
-| 23:45 | Kshitij Aggarwal            | Population synthesis study of millisecond pulsar spectral indexes |
-| 00:00 | Shashank Bhat               | Mask R-CNN based Accelerated Binary Pulsar Signature Detection for Square Kilometre Array |
-| 00:15 | Rahul Sengar                | GPU accelerated reprocessing of the HTRU-S LowLat and PMPS Survey: Discovery of 83 pulsars. |
-| 00:30 | Gather.Town Discussion	 |  | 
+| 23:00 | Maura McLaughlin and Hannah Middleton | Welcome and overview |
+| 23:10 | Prajwal Voraganti Padmanabh | The MPIfR Galactic Plane survey: System setup and early discoveries |
+| 23:25 | Bhaswati Bhattacharyya      | Pulsar searches with the GMRT |
+| 23:40 | Zhichen Pan                 | FAST Globular Cluster Pulsar Survey |
+| 23:55 | Kshitij Aggarwal            | Population synthesis study of millisecond pulsar spectral indexes |
+| 00:10 | Shashank Bhat               | Mask R-CNN based Accelerated Binary Pulsar Signature Detection for Square Kilometre Array |
+| 00:25 | Rahul Sengar                | GPU accelerated reprocessing of the HTRU-S LowLat and PMPS Survey: Discovery of 83 pulsars. |
+| 00:40 | Gather.Town Discussion	 |  | 
