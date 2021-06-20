@@ -7,6 +7,9 @@ See below for Thursday session details and connection information. See the [abst
 Start time: 07:00 UTC
 
 Zoom: [https://nanograv.zoom.us/j/99856675077](https://nanograv.zoom.us/j/99856675077)
+
+YouTube: [https://youtu.be/CE7p6O5PCiI](https://youtu.be/CE7p6O5PCiI)
+
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: Ramesh Bhat
@@ -25,6 +28,9 @@ Chair: Ramesh Bhat
 Start time: 15:00 UTC
 
 Zoom: [https://nanograv.zoom.us/j/99179873757](https://nanograv.zoom.us/j/99179873757)
+
+YouTube: [https://youtu.be/D8hNEOZ5bWM](https://youtu.be/D8hNEOZ5bWM)
+
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: Delphine Perrodin
@@ -44,6 +50,9 @@ Chair: Delphine Perrodin
 Start time: 23:00 UTC
 
 Zoom: [https://nanograv.zoom.us/j/96531929821](https://nanograv.zoom.us/j/96531929821)
+
+YouTube: [https://youtu.be/U24SlzHrsE0](https://youtu.be/U24SlzHrsE0)
+
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: Shi Dai
