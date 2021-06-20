@@ -10,7 +10,7 @@ Start time: 07:00 UTC
 
 Zoom: [https://nanograv.zoom.us/j/96429191501](https://nanograv.zoom.us/j/96429191501)
 
-Youtube: 
+Youtube: [https://youtu.be/d6b-MBQUgac](https://youtu.be/d6b-MBQUgac)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
@@ -30,6 +30,9 @@ Chair: Michael Kramer
 Start time: 15:00 UTC
 
 Zoom: [https://nanograv.zoom.us/j/96612680543](https://nanograv.zoom.us/j/96612680543)
+
+YouTube: [https://youtu.be/8Ephm43JE24](https://youtu.be/8Ephm43JE24)
+
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: David Nice
@@ -50,6 +53,9 @@ Chair: David Nice
 Start time: 23:00 UTC
 
 Zoom:  [https://nanograv.zoom.us/j/93260684627](https://nanograv.zoom.us/j/93260684627)
+
+YouTube: [https://youtu.be/utmqIw21n-g](https://youtu.be/utmqIw21n-g)
+
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: Megan DeCesar
