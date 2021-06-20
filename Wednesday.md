@@ -7,6 +7,9 @@ See below for Wednesday session details and connection information. See the [abs
 Start time: 07:00 UTC
 
 Zoom: [ https://nanograv.zoom.us/j/94109679295]( https://nanograv.zoom.us/j/94109679295)
+
+YouTube: [https://youtu.be/q64946K-AfQ](https://youtu.be/q64946K-AfQ)
+
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 
@@ -26,6 +29,9 @@ Chair: Renee Spiewak
 Start time: 15:00 UTC
 
 Zoom: [https://nanograv.zoom.us/j/95481900553](https://nanograv.zoom.us/j/95481900553)
+
+YouTube: [https://youtu.be/zd1lDSHgsBQ](https://youtu.be/zd1lDSHgsBQ)
+
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: Dan Stinebring
@@ -48,6 +54,9 @@ Chair: Dan Stinebring
 Start time: 23:00 UTC
 
 Zoom: [https://nanograv.zoom.us/j/92853267933](https://nanograv.zoom.us/j/92853267933)
+
+YouTube: [https://youtu.be/0xMRyOsqNh4](https://youtu.be/0xMRyOsqNh4)
+
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
 Chair: Sarah Burke Spolaor
