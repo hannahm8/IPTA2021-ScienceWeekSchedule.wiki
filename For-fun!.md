@@ -1,0 +1,21 @@
+# 
+
+## Origami
+
+Try your hand at some origami radio telescope building [here](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Origami.pdf)!
+
+Share a photo of your results here or email to hannahmiddleton@swin.edu.au
+
+
+## 3 Minute Talks
+
+We invite you to submit a short outreach presentation video to our EPO competition! 
+
+Videos can be a maximum of three minutes, be aimed at a general public audience, and you can use it to explain any aspect of IPTA-related science. The videos will be shared through the IPTA YouTube channel and in Gather.Town during the meeting. 
+
+Please upload your video to:
+https://drive.google.com/drive/folders/146t8QgUwD6VGyCdobo2dZ85OnTYIRXvI?usp=sharing 
+by the end of Wednesday 23rd June. 
+
+Look forward to seeing your videos! 
+
