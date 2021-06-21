@@ -15,7 +15,7 @@ Videos can be a maximum of three minutes, be aimed at a general public audience,
 
 Please upload your video to:
 https://drive.google.com/drive/folders/146t8QgUwD6VGyCdobo2dZ85OnTYIRXvI?usp=sharing 
-by the end of Wednesday 23rd June. 
+by the end of Thursday 24th June. 
 
 Look forward to seeing your videos! 
 
