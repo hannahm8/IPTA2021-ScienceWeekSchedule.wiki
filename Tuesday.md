@@ -51,7 +51,7 @@ Chair: Ingrid Stairs
 
 Start time: 23:00 UTC
 
-Zoom: [https://nanograv.zoom.us/j/93293885526](https://nanograv.zoom.us/j/93293885526)
+Zoom: [https://nanograv.zoom.us/j/97783861624](https://nanograv.zoom.us/j/97783861624)
 
 YouTube: [https://youtu.be/ZKK4m6AXO2A](https://youtu.be/ZKK4m6AXO2A)
 
