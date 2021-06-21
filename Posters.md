@@ -49,7 +49,8 @@ such glitching pulsars.
 <br>
 ***
 **Parul Janagal**<br>
-**Title:** Wide-band study of the subpulse drifting phenomenon in PSR J1822-2256 
+**Title:** Wide-band study of the subpulse drifting phenomenon in PSR J1822-2256 <br>
+**Abstract:** Pulsars are nature's premier laboratories for extreme physics, e.g., physics under extremely high gravitational and magnetic fields. Their emission mechanism is still an outstanding problem. The phenomenon of sub-pulse drifting, where systematic shifts are observed in the pulse phases of substructures within the main pulse (i.e., subpulses) and nulling (where pulsar emission temporarily ceases), can potentially provide an essential key for unlocking the mystery of how pulsars work. Intending to investigate the underlying emission physics, we have undertaken phased-array observations of the pulsar PSR J1822-2256, simultaneously covering the 300-500 MHz and 550-750 MHz frequency bands using the upgraded Giant Metrewave Radio Telescope (uGMRT). Our observations and analysis exploit the GMRT's high sensitivity, wide bandwidths, and sub-array capabilities. We will present new results emerging from our wide-band investigation of single-pulse properties of the observed pulsar. I will mainly concentrate on the detection of new subpulse drifting modes and pseudonulls for this pulsar. I will also discuss some of the open questions and results that our study presents, which can aid in understanding the pulsar emission process to greater depths. This project, presenting one of the first wide-band studies of single-pulse properties, sheds some light on the frequency dependence of single-pulse characteristics of pulsar emission. Finally, we will discuss the implications of these results on the inferred carousel geometry and emission heights for PSR J1822-2256. 
 <br>
 ***
 **Sanigita Kumari**<br>
@@ -57,7 +58,10 @@ such glitching pulsars.
 <br>
 ***
 **Shubham Singh**<br>
-**Title:** Searching for long period pulsars with GRISS-survey
+**Title:** Searching for long period pulsars with GRISS-survey<br>
+**Abstract:** Despite more than five decades of pulsar searches,  the fraction of long-period pulsars is very small in the current population. Only ∼8% of all pulsars discovered till date have periods longer than 2 seconds. This could be due to selection biases that are inherent in our current search paradigms, which are based on the conventional frequency-domain searches using Fast Fourier Transform (FFT). Discovery of an increased number of long period pulsars will populate the pulsar period versus period derivative diagram putting additional constraints on the theoretical death-line, a line predicted by pulsar emission models where radio emission is expected to cease. For example ultra-slow pulsars PSR J2144-3933, with a period of 8.5 seconds and PSR 0250+5854 with a period of 23.5 seconds are situated very near to the death line, restricting the pulsar death line. In addition, investigation of single pulse properties such as sub-pulse drifting and nulling of the relatively long period pulsars are particularly useful to constrain pulsar emission models. 
+<br>
+Ongoing pulsar surveys (e.g. PALFA, SUPERB) have implemented a time-domain approach based on the Fast Folding Algorithm (FFA) to enhance detection significance of pulsars with relatively longer periods. We have implemented this approach on the ongoing GMRT High Resolution Southern Sky (GHRSS) survey, which is an off-Galactic plane survey at 300-500 MHz. This survey, having an encouraging pulsar per square degree discovery rate, resulted in discovery of 24 pulsars, out of which only 2 are slower than a second.  We are now reprocessing ∼4000 square-degree archival GHRSS data, along with new data that is coming in from ongoing observations. I will present a comparison of the two techniques (FFT and FFA) over a range of parameters such as period, duty-cycle, profile shape as well as the instrumental red-noise contribution. Since GHRSS survey fields are getting processed simultaneously with FFT and FFA, a comparative study from re-detection of in-beam known pulsars will be highlighted. The results (including new discoveries) from the FFA search of GHRSS survey data will also be reported.
 <br>
 ***
 **Yi-Qian Qian**<br>
