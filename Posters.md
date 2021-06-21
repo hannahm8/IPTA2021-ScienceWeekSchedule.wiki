@@ -1,4 +1,5 @@
 # Posters
+Posters can be viewed in the Gather.Town Poster Hall. If you would like to upload a poster, please add it to this [google drive](https://drive.google.com/drive/u/0/folders/1qZrzDEKCq9ASh5oHi3CPqyoVNScmFK0T) (where you can also see the poster files) or email it to the LOC. 
 
 ***
 **Chia Min Tan** <br>
@@ -18,6 +19,10 @@
 ***
 **Michael Lam**<br>
 **Title:** SCARFIMA modeling of dispersion measure timescales
+<br>
+***
+**Musfar Kozhikkal**<br>
+**Title:** Mass-Redshift Dependency of Super Massive Black Hole Binaries in Gravitational Wave Background
 <br>
 ***
 **Nataliya Porayko**<br>
