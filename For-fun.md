@@ -7,7 +7,7 @@ Try your hand at some origami radio telescope building [here](https://github.com
 Share a photo of your results in this [google drive](https://drive.google.com/drive/folders/1ld10sUJ-rfxDCQu0qmsfndbrSDVDRrM2?usp=sharing) or email to hannahmiddleton@swin.edu.au.
 
 
-## 3 Minute Talks
+## 3 Minute Talk Competition
 
 We invite you to submit a short outreach presentation video to our EPO competition! 
 
@@ -15,7 +15,9 @@ Videos can be a maximum of three minutes, be aimed at a general public audience,
 
 Please upload your video to:
 https://drive.google.com/drive/folders/146t8QgUwD6VGyCdobo2dZ85OnTYIRXvI?usp=sharing 
-by the end of Thursday 24th June. 
+or share via another file sharing means with hannahmiddleton@swin.edu.au by the end of Thursday 24th June. 
+
+**Prizes!** Your choice of pulsar mug or pulsar T-shirt! 
 
 Look forward to seeing your videos! 
 
