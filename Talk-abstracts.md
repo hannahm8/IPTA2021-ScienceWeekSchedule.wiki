@@ -1,6 +1,6 @@
-# Abstracts
+# Talk abstracts
 
-Abstracts are listed below alphabetically by speaker name. 
+Talk abstracts are listed below alphabetically by speaker name. 
 
 ***
 
