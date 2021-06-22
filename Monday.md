@@ -14,6 +14,8 @@ Youtube: [https://youtu.be/d6b-MBQUgac](https://youtu.be/d6b-MBQUgac)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
+
 Chair: Michael Kramer
 
 | Time (UTC) | Speaker(s) | Title |
@@ -34,6 +36,8 @@ Zoom: [https://nanograv.zoom.us/j/96612680543](https://nanograv.zoom.us/j/966126
 YouTube: [https://youtu.be/8Ephm43JE24](https://youtu.be/8Ephm43JE24)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
+
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
 
 Chair: David Nice
 
@@ -57,6 +61,8 @@ Zoom:  [https://nanograv.zoom.us/j/93260684627](https://nanograv.zoom.us/j/93260
 YouTube: [https://youtu.be/utmqIw21n-g](https://youtu.be/utmqIw21n-g)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
+
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
 
 Chair: Megan DeCesar
 
