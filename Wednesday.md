@@ -12,6 +12,7 @@ YouTube: [https://youtu.be/q64946K-AfQ](https://youtu.be/q64946K-AfQ)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
 
 Chair: Renee Spiewak
 
@@ -33,6 +34,8 @@ Zoom: [https://nanograv.zoom.us/j/95481900553](https://nanograv.zoom.us/j/954819
 YouTube: [https://youtu.be/zd1lDSHgsBQ](https://youtu.be/zd1lDSHgsBQ)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
+
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
 
 Chair: Dan Stinebring
 
@@ -58,6 +61,8 @@ Zoom: [https://nanograv.zoom.us/j/92853267933](https://nanograv.zoom.us/j/928532
 YouTube: [https://youtu.be/0xMRyOsqNh4](https://youtu.be/0xMRyOsqNh4)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
+
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
 
 Chair: Sarah Burke Spolaor
 
