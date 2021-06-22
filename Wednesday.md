@@ -23,7 +23,7 @@ Chair: Renee Spiewak
 | 7:45 | Boris Goncharov      | Noise Budget Overview |
 | 8:15 | Yanjun Guo           | Ephemeris Modeling Overview |
 | 8:45 | Aditya Parthasarathy | Pulse stochasticity studies in millisecond pulsars using MeerKAT |
-| 9:00 | Gather.Town Discussion	 | |
+| 9:00 | Zoom & Gather.Town Discussion	 | |
 		
 ## Session 8: Noise Budget
 
@@ -50,7 +50,7 @@ Chair: Dan Stinebring
 | 16:15 | Aurélien Chalumeau                 | Single-pulsar noise model selection on the EPTA DR2 6-pulsar dataset |
 | 16:30 | Jeffrey Hazboun                    | NANOGrav 12.5-year Noise Modeling |
 |16:45|Konstantinos Gourgouliatos|Contribution of the mangetospheric moment of inertia to pulsar timing noise|
-| 16:45 | Gather.Town Discussion	 | |
+| 17:00 | Zoom & Gather.Town Discussion	 | |
 		
 ## Session 9: GW Detection
 
@@ -72,4 +72,4 @@ Chair: Sarah Burke Spolaor
 | 00:00 | Sarah Vigeland | Detection Overview |
 | 00:30 | Levi Schult    | Factorized Likelihood and Dropout Analyses of IPTADR2 |
 | 00:45 | Aaron Johnson  | Examining Bias in Gravitational Wave Statistics for Pulsar Timing Arrays |
-| 01:00 | Gather.Town Discussion	     | |
+| 01:00 | Zoom & Gather.Town Discussion	     | |
