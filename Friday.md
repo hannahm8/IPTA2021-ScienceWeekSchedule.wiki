@@ -12,6 +12,8 @@ YouTube: [https://youtu.be/SEpT0o6Ccxc](https://youtu.be/SEpT0o6Ccxc)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
+
 Chair: Alberto Sesana
 
 
@@ -34,6 +36,8 @@ Zoom: [https://nanograv.zoom.us/j/93009027417](https://nanograv.zoom.us/j/930090
 YouTube: [https://youtu.be/MDtaEg_KgYk](https://youtu.be/MDtaEg_KgYk)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
+
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
 
 Chair: Katerina Chatziioannou
 
