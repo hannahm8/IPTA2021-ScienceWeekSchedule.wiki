@@ -12,6 +12,8 @@ YouTube: [https://youtu.be/oUYpa4FxrdE](https://youtu.be/oUYpa4FxrdE)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
+
 Chair: Willem van Straten
 
 | Time (UTC) | Speaker(s) | Title | 
@@ -35,6 +37,8 @@ YouTube: [https://youtu.be/aeAyRv8vbtY](https://youtu.be/aeAyRv8vbtY)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
+
 Chair: Ingrid Stairs
 
 
@@ -56,6 +60,8 @@ Zoom: [https://nanograv.zoom.us/j/97783861624](https://nanograv.zoom.us/j/977838
 YouTube: [https://youtu.be/ZKK4m6AXO2A](https://youtu.be/ZKK4m6AXO2A)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
+
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
 
 Chair: Matthew Bailes
 
