@@ -12,6 +12,8 @@ YouTube: [https://youtu.be/CE7p6O5PCiI](https://youtu.be/CE7p6O5PCiI)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
 
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
+
 Chair: Ramesh Bhat
 
 | Time (UTC) | Speaker(s) | Title |
@@ -32,6 +34,8 @@ Zoom: [https://nanograv.zoom.us/j/99179873757](https://nanograv.zoom.us/j/991798
 YouTube: [https://youtu.be/D8hNEOZ5bWM](https://youtu.be/D8hNEOZ5bWM)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
+
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
 
 Chair: Delphine Perrodin
 
@@ -54,6 +58,8 @@ Zoom: [https://nanograv.zoom.us/j/96531929821](https://nanograv.zoom.us/j/965319
 YouTube: [https://youtu.be/U24SlzHrsE0](https://youtu.be/U24SlzHrsE0)
 
 Slido: [https://app.sli.do/event/mgsayycu](https://app.sli.do/event/mgsayycu)
+
+Gather.Town link: [https://gather.town/i/3GvkNq2F](https://gather.town/i/3GvkNq2F) [Password: #IPTA2021]
 
 Chair: Shi Dai
 
