@@ -24,7 +24,7 @@ Chair: Willem van Straten
 | 8:00 | Axl Rogers     | Demonstrating the Impact of Instrumental Calibration on high-precision Pulsar Timing |
 | 8:15 | Marcus Lower   | A MeerKAT’s perspective of the Double Pulsar eclipses |
 | 8:30 | Patrick Meyers | Using pulsar timing data to perform parameter estimation of  a two-component neutron star model with spin wandering 
-| 8:45 | Gather.Town Discussion		| |
+| 8:45 | Zoom & Gather.Town Discussion		| |
 
 
 ## Session 5: Pulsar Timing
@@ -49,7 +49,7 @@ Chair: Ingrid Stairs
 | 16:15 | Mayuresh Surnis | The Abrupt Profile Shape Change in PSR J1713+0747: Implications on the Timing Precision |
 | 16:30 | Liam Dunn       | Pulsar timing and glitch detection with a hidden Markov model |
 | 16:45 | Qiaohong Wang   | Controlling Outlier Contamination In Multimessenger Time-domain Searches For Supermasssive Binary Black Hole |
-| 17:00 | Gather.Town Discussion	      | |
+| 17:00 | Zoom & Gather.Town Discussion	      | |
 		
 ## Session 6: Pulsar Timing
 
@@ -75,4 +75,4 @@ Chair: Matthew Bailes
 | 00:15 | Jayanta Roy       | Pulsar timing studies with the uGMRT |
 | 00:30 | Jing Luo          | PINT a new pulsar timing package, version 0.8 |
 | 00:45 | Deborah Good      | Enhancing the NANOGrav Dataset with CHIME/Pulsar |
-| 01:00 | Gather.Town Discussion	        | |
+| 01:00 | Zoom & Gather.Town Discussion	        | |
