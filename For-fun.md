@@ -21,6 +21,6 @@ Look forward to seeing your videos.
 
 Try your hand at some origami radio telescope building [here](https://github.com/hannahm8/IPTA2021-ScienceWeekSchedule/wiki/Origami.pdf) (patterns from [Nobeyama Radio Observatory](www.nro.nao.ac.jp/en/gallery/)).
 
-A video of how to build your telescope can be seen here: [https://youtu.be/SnjwUVvVpvE][https://youtu.be/SnjwUVvVpvE].
+A video of how to build your telescope can be seen here: [https://youtu.be/SnjwUVvVpvE](https://youtu.be/SnjwUVvVpvE).
 
 Share a photo of your results in these [google slides](https://docs.google.com/presentation/d/1PHWapKLoB5MFhvf8SO0rJieX3jRBj1J9SUKcRBIjoeE/edit#slide=id.p) or email to hannahmiddleton@swin.edu.au.
