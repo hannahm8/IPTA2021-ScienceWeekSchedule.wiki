@@ -23,7 +23,7 @@ Chair: Ramesh Bhat
 | 7:45 | Boris Goncharov   | Search for the nanohertz gravitational-wave background with the PPTA and a common-spectrum red process |
 | 8:00 | Nicolas Caballero | Current results from the Gravitational-wave background search using EPTA DR2 |
 | 8:15 | Mikel Falxa       | 95% upper limit on strain amplitude for Continuous Gravitational Wave signal using IPTA DR2 |
-| 8:30 | Gather.Town Poster Session    | |
+| 8:30 | Gather.Town Poster Session    | One-minute Zoom poster advertisements before moving to GatherTown |
 		
 ## Session 11: Facilities/GW Detection
 
@@ -46,7 +46,7 @@ Chair: Delphine Perrodin
 | 15:45 | William Lamb | Punch It! Speeding up SGWB characterisation with the Generalised Factorised Likelihood |
 | 16:00 | Andrew Zic   | Pushing the limits of common red noise inference |
 | 16:15 | Yan Wang     | Extending the frequency reach of pulsar timing array based gravitational wave search without high cadence observations |
-| 16:30 | Gather.Town Poster Session  | |
+| 16:30 | Gather.Town Poster Session  | One-minute Zoom poster advertisements before moving to GatherTown |
 		
 
 ## Session 12: GW Detection/DEI
@@ -70,4 +70,4 @@ Chair: Shi Dai
 | 23:30 | Matthew Kerr     | A Fermi Pulsar Timing Array Constrains the GWB |
 | 23:45 | Caitlin Witt     | The NANOGrav 12.5-year Data Set: Searches for Continuous Gravitational Waves from Individual Supermassive Black Hole Binaries |
 | 00:00 | Linda Betts      | Evidence based strategies for achieving gender diversity and inclusion in the sciences: and why unconscious bias training is not going to solve it |
-| 01:00 | Gather.Town Poster Session |  |
+| 01:00 | Gather.Town Poster Session | One-minute Zoom poster advertisements before moving to GatherTown |
