@@ -49,7 +49,7 @@ Chair: Dan Stinebring
 | 16:00 | Krishnakumar Moochickal Ambalappat | InPTA three year dataset: Understanding the ISM and Solar wind |
 | 16:15 | Aurélien Chalumeau                 | Single-pulsar noise model selection on the EPTA DR2 6-pulsar dataset |
 | 16:30 | Jeffrey Hazboun                    | NANOGrav 12.5-year Noise Modeling |
-|16:45|Konstantinos Gourgouliatos|Contribution of the mangetospheric moment of inertia to pulsar timing noise|
+| 16:45 | Konstantinos Gourgouliatos         | Magnetic field variation due to Biermann-Battery and timing noise in MSPs |
 | 17:00 | Zoom & Gather.Town Discussion	 | |
 		
 ## Session 9: GW Detection
