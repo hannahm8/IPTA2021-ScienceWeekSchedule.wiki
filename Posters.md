@@ -60,6 +60,9 @@ such glitching pulsars.
 **Abstract:** Pulsars are nature's premier laboratories for extreme physics, e.g., physics under extremely high gravitational and magnetic fields. Their emission mechanism is still an outstanding problem. The phenomenon of sub-pulse drifting, where systematic shifts are observed in the pulse phases of substructures within the main pulse (i.e., subpulses) and nulling (where pulsar emission temporarily ceases), can potentially provide an essential key for unlocking the mystery of how pulsars work. Intending to investigate the underlying emission physics, we have undertaken phased-array observations of the pulsar PSR J1822-2256, simultaneously covering the 300-500 MHz and 550-750 MHz frequency bands using the upgraded Giant Metrewave Radio Telescope (uGMRT). Our observations and analysis exploit the GMRT's high sensitivity, wide bandwidths, and sub-array capabilities. We will present new results emerging from our wide-band investigation of single-pulse properties of the observed pulsar. I will mainly concentrate on the detection of new subpulse drifting modes and pseudonulls for this pulsar. I will also discuss some of the open questions and results that our study presents, which can aid in understanding the pulsar emission process to greater depths. This project, presenting one of the first wide-band studies of single-pulse properties, sheds some light on the frequency dependence of single-pulse characteristics of pulsar emission. Finally, we will discuss the implications of these results on the inferred carousel geometry and emission heights for PSR J1822-2256. 
 <br>
 ***
+**Ranjan Laha**<br>
+**Title:** Probing muonic forces with neutron star binaries <br>
+***
 **Sanigita Kumari**<br>
 **Title:** 10 years of timing study of the black-widow pulsar J1544+4937 
 <br>
