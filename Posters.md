@@ -54,6 +54,7 @@ such glitching pulsars.
 **Musfar Kozhikkal**<br>
 **Title:** Mass-Redshift Dependency of Super Massive Black Hole Binaries in Gravitational Wave Background
 <br>
+***
 **Natalia Lewandowska**<br>
 **Title:** High Time Resolution Polarimetry Studies of Radio Giant Pulses from the Crab Pulsar
 <br>
