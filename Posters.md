@@ -42,6 +42,10 @@ such glitching pulsars.
 **Title:** Application of PulsePortraiture to low-frequency data
 <br>
 ***
+**Megan Jones**<br>
+**Title:** Low-frequency Observations to Monitor Dispersion with the GMRT
+<br>
+***
 **Michael Lam**<br>
 **Title:** SCARFIMA modeling of dispersion measure timescales <br>
 **Abstract:** Pulses from radio pulsars become dispersed as they pass through the ionized interstellar medium. This dispersive effect delays pulses as a function of radio frequency as well as the DM, the integrated line-of-sight electron density. Changes in the Earth-pulsar line of sight cause well-known, significant time variability of the DM. We have developed the statistical framework to describe DM timeseries as Seasonal (S) Continuous (C) Autoregressive (AR) Fractionally (F) Integrated (I) Moving Average (MA) processes. The advantage of the SCARFIMA approach is that it can naturally separate the various contributions to the DM variations and that since we understand the underlying physics, we do not have to identify the order of the ARMA component via complex model selection. The turbulent component of the medium produces variations described by a power-law red-noise spectrum whose index can be estimated with an ARFIMA(0, d, 0) process after differencing. This differencing also naturally removes contamination of the timeseries by any linear trends in the DM due to radial Earth-pulsar motions, which can then be recovered  Priors on the amplitude of the spectrum can be made using pulsar scintillation measurements. Variations due to the line of sight crossing the solar wind can be modeled as a SARMA process with a yearly timescale and low-order ARMA components. The continuous analogue to SARFIMA is required for the irregularly sampled timeseries with variable measurement errors. The maximum likelihood approach to parameter estimates can be extended to multiple DM timeseries to create a pulsar interstellar medium array (PISMA) with the goal of measuring correlated signatures in pulsar data due to the interstellar medium and solar wind, analogously to the observation of a pulsar timing array (PTA) with the goal of measuring correlated signatures due to gravitational waves.
@@ -49,6 +53,9 @@ such glitching pulsars.
 ***
 **Musfar Kozhikkal**<br>
 **Title:** Mass-Redshift Dependency of Super Massive Black Hole Binaries in Gravitational Wave Background
+<br>
+**Natalia Lewandowska**<br>
+**Title:** High Time Resolution Polarimetry Studies of Radio Giant Pulses from the Crab Pulsar
 <br>
 ***
 **Nataliya Porayko**<br>
@@ -72,6 +79,10 @@ such glitching pulsars.
 **Abstract:** Despite more than five decades of pulsar searches,  the fraction of long-period pulsars is very small in the current population. Only ∼8% of all pulsars discovered till date have periods longer than 2 seconds. This could be due to selection biases that are inherent in our current search paradigms, which are based on the conventional frequency-domain searches using Fast Fourier Transform (FFT). Discovery of an increased number of long period pulsars will populate the pulsar period versus period derivative diagram putting additional constraints on the theoretical death-line, a line predicted by pulsar emission models where radio emission is expected to cease. For example ultra-slow pulsars PSR J2144-3933, with a period of 8.5 seconds and PSR 0250+5854 with a period of 23.5 seconds are situated very near to the death line, restricting the pulsar death line. In addition, investigation of single pulse properties such as sub-pulse drifting and nulling of the relatively long period pulsars are particularly useful to constrain pulsar emission models. 
 <br>
 Ongoing pulsar surveys (e.g. PALFA, SUPERB) have implemented a time-domain approach based on the Fast Folding Algorithm (FFA) to enhance detection significance of pulsars with relatively longer periods. We have implemented this approach on the ongoing GMRT High Resolution Southern Sky (GHRSS) survey, which is an off-Galactic plane survey at 300-500 MHz. This survey, having an encouraging pulsar per square degree discovery rate, resulted in discovery of 24 pulsars, out of which only 2 are slower than a second.  We are now reprocessing ∼4000 square-degree archival GHRSS data, along with new data that is coming in from ongoing observations. I will present a comparison of the two techniques (FFT and FFA) over a range of parameters such as period, duty-cycle, profile shape as well as the instrumental red-noise contribution. Since GHRSS survey fields are getting processed simultaneously with FFT and FFA, a comparative study from re-detection of in-beam known pulsars will be highlighted. The results (including new discoveries) from the FFA search of GHRSS survey data will also be reported.
+<br>
+***
+**Timothy Olszanski**<br>
+**Title:** Follow-up of Pulsars Discovered in the Arecibo 327-MHz Drift-Scan Pulsar Survey 
 <br>
 ***
 **Yi-Qian Qian**<br>
