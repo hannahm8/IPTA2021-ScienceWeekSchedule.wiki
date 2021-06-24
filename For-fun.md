@@ -15,6 +15,14 @@ or share via another file sharing means with hannahmiddleton@swin.edu.au by the 
 
 Look forward to seeing your videos.
 
+EPO talk viewing now available on GatherTown!
+How to find them:
+1. Go to the big fountain in the main room.
+2. There are new teleports on the left and right of the big fountain.
+3. Stepping on the teleport, takes you to a new room. 
+4. There are projector icons on several tables. Walk up to a table and press "x" on the keyboard to view a talk. 
+5. For another talk, head to another table!
+
 
 
 ## Origami Radio Telescope Building! 
