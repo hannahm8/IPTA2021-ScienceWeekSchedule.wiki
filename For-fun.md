@@ -19,8 +19,8 @@ Look forward to seeing your videos.
 
 You can view the talks below: 
  - Formation of Pulsars by Haley Wahl: [https://youtu.be/u9zDEJIoi_0](https://youtu.be/u9zDEJIoi_0)
- - PTAs by Kushaal Kumar Pothula [https://youtu.be/FrsYqz8rgIw](https://youtu.be/FrsYqz8rgIw)
- - PTAs by Neel Kolhe: [https://youtu.be/3UJ7p1CRjxk](https://youtu.be/3UJ7p1CRjxk)
+ - Pulsar Timing Arrays by Kushaal Kumar Pothula [https://youtu.be/FrsYqz8rgIw](https://youtu.be/FrsYqz8rgIw)
+ - Pulsar Timing Arrays by Neel Kolhe: [https://youtu.be/3UJ7p1CRjxk](https://youtu.be/3UJ7p1CRjxk)
 
 And also on GatherTown. How to find them:
 1. Go to the big fountain in the main room.
