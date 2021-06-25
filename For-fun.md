@@ -9,19 +9,26 @@ Videos can be a maximum of three minutes, be aimed at a general public audience,
 
 Please upload your video to:
 https://drive.google.com/drive/folders/146t8QgUwD6VGyCdobo2dZ85OnTYIRXvI?usp=sharing 
-or share via another file sharing means with hannahmiddleton@swin.edu.au by the end of Thursday 24th June. 
+or share via another file sharing means with hannahmiddleton@swin.edu.au by the end of Thursday 24th June.
 
 **3 Min Talk Prizes!** Your choice of pulsar mug or pulsar T-shirt! 
 
 Look forward to seeing your videos.
 
-EPO talk viewing now available on GatherTown!
-How to find them:
+**Thank you to all the 3-minute EPO talk entrants!**
+
+You can view the talks below: 
+ - Formation of Pulsars by Haley Wahl: [https://youtu.be/u9zDEJIoi_0](https://youtu.be/u9zDEJIoi_0)
+ - PTAs by Kushaal Kumar Pothula [https://youtu.be/FrsYqz8rgIw](https://youtu.be/FrsYqz8rgIw)
+ - PTAs by Neel Kolhe: [https://youtu.be/3UJ7p1CRjxk](https://youtu.be/3UJ7p1CRjxk)
+
+And also on GatherTown. How to find them:
 1. Go to the big fountain in the main room.
 2. There are new teleports on the left and right of the big fountain.
 3. Stepping on the teleport, takes you to a new room. 
 4. There are projector icons on several tables. Walk up to a table and press "x" on the keyboard to view a talk. 
 5. For another talk, head to another table!
+
 
 
 
